@@ -1,4 +1,4 @@
-**## Team Members**
+## Team Members
 
 Michael Hui
 
@@ -6,4 +6,4 @@ Timothy Huo
 
 Marissa Halim
 
-**## Our Emails **
+## Our Emails
