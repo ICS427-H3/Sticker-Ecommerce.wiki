@@ -1,9 +1,7 @@
 ## Team Members
 
-Michael Hui
+Michael Hui       |      huim@hawaii.edu
 
-Timothy Huo
+Timothy Huo       |      thuo@hawaii.edu
 
-Marissa Halim
-
-## Our Emails
+Marissa Halim     |      mhalim@hawaii.edu
