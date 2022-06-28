@@ -1,11 +1,8 @@
 ### How to run this project locally
-1. Clone the project
-2. In the terminal, cd into the client folder. Run 'npm install'.
-3. In that same terminal, run 'npm start'
+1. Clone the project from Github.
+2. In the terminal, cd into the client folder. Run 'npm install' to download all the dependencies for the project.
+3. In that same terminal, run 'npm start'.
 4. In a new terminal, cd into server. Run 'npm start devStart'.
-
-### Security Notes
-
 
 ### Sign-up Page
 ![signupPage](https://github.com/ICS427-H3/Sticker-Ecommerce/blob/main/client/public/signupPage.png)
