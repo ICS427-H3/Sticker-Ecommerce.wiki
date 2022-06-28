@@ -5,16 +5,21 @@
 4. In a new terminal, cd into server. Run 'npm start devStart'.
 
 ### Sign-up Page
+New users can fill out the necessary fields to create an account. 
 ![signupPage](https://github.com/ICS427-H3/Sticker-Ecommerce/blob/main/client/public/signupPage.png)
 
 ### Sign-in Page
+Returning users can log in via the Sign In button on the landing page. 
 ![signinPage](https://github.com/ICS427-H3/Sticker-Ecommerce/blob/main/client/public/signinPage.png)
 
 ### Shop Page
+Upon logging in, the user can view available stickers for sale. 
 ![shopPage](https://github.com/ICS427-H3/Sticker-Ecommerce/blob/main/client/public/shopPage.png)
 
 ### Create Sticker Page
+Admins will be able to create stickers to be published on the shop page. 
 ![createStickerPage](https://github.com/ICS427-H3/Sticker-Ecommerce/blob/main/client/public/createStickerPage.png)
 
 ### Cart Page
+The user could also add a sticker to the cart that could be later purchased for. 
 ![cartPage](https://github.com/ICS427-H3/Sticker-Ecommerce/blob/main/client/public/cartPage.png)
