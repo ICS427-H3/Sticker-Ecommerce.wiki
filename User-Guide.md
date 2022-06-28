@@ -4,6 +4,25 @@
 3. In that same terminal, run 'npm start'.
 4. In a new terminal, cd into server. Run 'npm start devStart'.
 
+### Tools and Versions
+* Visual Studio Code: 1.67.1
+* GitHub Desktop: 3.0.1
+* git: 2.30.1
+* NodeJS: 16.15.1
+* npm: 8.11.0
+* MySQL Workbench: 8.0.29
+* ReactJS: 18.1.0
+* axios from npm: 0.27.2
+* Bootstrap: 5.1.3
+* React Bootstrap: 2.4.0
+* HTML: 5
+* ExpressJS: 4.18.1
+* MySQL: 2.18.1
+* body-parser: 1.20.0
+* cors: 2.8.5
+* nodemon: 2.0.16
+
+
 ### Sign-up Page
 New users can fill out the necessary fields to create an account. 
 ![signupPage](https://github.com/ICS427-H3/Sticker-Ecommerce/blob/main/client/public/signupPage.png)
